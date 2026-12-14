@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+private-quote*.json
+quote-body*.json
+quote-headers*.txt
+.env
+.env.*

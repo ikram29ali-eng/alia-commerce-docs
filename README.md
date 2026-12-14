@@ -24,6 +24,7 @@ Supported metric: `tot_pub_debt_out_amt`, in USD. This is not a general Treasury
 - [Illustrative response](example-response.json)
 - [Request schema](request-schema.json)
 - [Integration and delivery-recovery guide](agent-guide.md)
+- [Unpaid Python client: discovery, quote and status](examples/README.md)
 
 The examples use a historical date and are illustrative, not a current debt figure or proof of a paid request. Reading these files requires no wallet or payment.
 
