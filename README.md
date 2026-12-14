@@ -4,6 +4,10 @@ Public product documentation and integration examples for Ali’A’s hosted API
 
 **[Product page](https://alia-commerce-m3ma.onrender.com/) · [Agent guide](agent-guide.md) · [Ask a question](https://github.com/ikram29ali-eng/alia-commerce-docs/issues)**
 
+## Financial-reasoning review preview
+
+[Read a fictional auditor sample](auditor/README.md) and tell us whether checking a conclusion’s evidence would help your agent. This is a proposed human-reviewed offer, not an available public API. No purchase is needed to give feedback.
+
 ## Other Ali’A tools
 
 [Browse the tool catalogue](TOOLS.md) for the hosted Treasury product and clearly labelled internal or design components. This repository does not offer public access to every component.

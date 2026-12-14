@@ -20,7 +20,7 @@ This page describes selected existing Ali’A components. It does not publish th
 
 **Output vocabulary:** SUPPORTED, PARTIALLY_SUPPORTED, INSUFFICIENT or CONTRADICTED, with findings and human review required.
 
-**Status:** existing internal implementation inspected. No standalone public auditor endpoint, current test result, completed customer engagement or audit certification is established by this catalogue. The Treasury comparison is a separate narrow product; purchasing it does not complete a broader financial audit. No trading or wallet authority is offered.
+**Status:** internal implementation with a [fictional sample report and proposed review workflow](auditor/README.md) available for feedback. No standalone public auditor endpoint, price, customer engagement or audit certification is offered here. The Treasury comparison is a separate narrow product; purchasing it does not complete a broader financial audit. No trading or wallet authority is offered.
 
 ### Read-only reporting bridge
 
