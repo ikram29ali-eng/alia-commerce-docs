@@ -1,0 +1,35 @@
+{
+  "claim": {
+    "metric": "tot_pub_debt_out_amt",
+    "record_date": "2026-12-10",
+    "value": "40806765587446.26",
+    "unit": "USD"
+  },
+  "agreement": "MATCH",
+  "product_release": {
+    "authorization": "OWNER_APPROVED_PRODUCT_POLICY",
+    "policy_id": "TREASURY-SOURCE-AGREEMENT-AUTO-1",
+    "policy_hash": "239ca2d4e4f4a6f43c1569a5dbd4cedf262774f91cd512cafba7ce9b1fc08696",
+    "per_request_human_approval_required": false,
+    "chargeable": true
+  },
+  "financial_reasoning_audit": {
+    "verdict": "INSUFFICIENT",
+    "human_review_required": true,
+    "review_status": "PENDING",
+    "certification_granted": false
+  },
+  "human_review_required": true,
+  "human_review_scope": "FINANCIAL_REASONING_AUDIT",
+  "independent_corroboration": false,
+  "certification": false,
+  "provenance": {
+    "publication_timestamp": null,
+    "observation_timestamp": null,
+    "record_date": "2026-12-10",
+    "freshness": "UNKNOWN_PUBLICATION_TIME"
+  },
+  "limitations": [
+    "Illustrative discovery example; actual response includes retrieval time and artifact hashes."
+  ]
+}

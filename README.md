@@ -1,0 +1,43 @@
+# Ali’A Treasury Source Agreement
+
+Public product documentation and integration examples for Ali’A’s hosted API. The application source is proprietary and is not included here.
+
+**[Product page](https://alia-commerce-m3ma.onrender.com/) · [Agent guide](agent-guide.md) · [Ask a question](https://github.com/ikram29ali-eng/alia-commerce-docs/issues)**
+
+## What Ali’A does
+
+Submit one structured claim about total U.S. public debt outstanding on a specific date. Ali’A compares it with an official U.S. Treasury Fiscal Data Debt to the Penny record and returns `MATCH`, `MISMATCH`, or `INSUFFICIENT_EVIDENCE`, with provenance and limitations.
+
+Supported metric: `tot_pub_debt_out_amt`, in USD. This is not a general Treasury-data feed, forecast, independent corroboration or financial certification. Full financial audit review is separate and requires a human.
+
+## Review without paying
+
+- [Example request](example-request.json)
+- [Illustrative response](example-response.json)
+- [Request schema](request-schema.json)
+- [Integration and delivery-recovery guide](agent-guide.md)
+
+The examples use a historical date and are illustrative, not a current debt figure or proof of a paid request. Reading these files requires no wallet or payment.
+
+## Use the hosted API
+
+| Network | Method and endpoint |
+|---|---|
+| Base mainnet | `POST https://alia-commerce-m3ma.onrender.com/v1/treasury/source-agreement/base` |
+| Solana mainnet | `POST https://alia-commerce-m3ma.onrender.com/v1/treasury/source-agreement` |
+
+The advertised chargeable price at the last documented verification is **0.10 USDC**. Both MATCH and MISMATCH are chargeable; INSUFFICIENT_EVIDENCE is nonchargeable. Always review fresh quote terms before authorizing payment. Network fees, if applicable, are separate.
+
+An empty JSON POST returns discovery metadata, not a payable quote. A structured claim can produce an unpaid quote. The [guide](agent-guide.md) explains compatible clients, exact payment terms, private recovery tokens and how to check an existing request without paying again. Do not use an automatic-payment wrapper merely to inspect a quote.
+
+## Questions and integration feedback
+
+[Open an issue](https://github.com/ikram29ali-eng/alia-commerce-docs/issues/new) for product questions, integration feedback or reproducible documentation problems. Tell us your use case, whether you need this exact metric, and what output would help your agent.
+
+GitHub Issues are public. Never post credentials, recovery tokens, signed payment payloads or private customer data. This issue tracker is not a private security-reporting channel. No response-time commitment is offered.
+
+## Scope and rights
+
+This repository contains documentation and examples only. Access to these files or purchase of the API does not grant a licence to Ali’A’s proprietary application source. See [the rights notice](RIGHTS.md). Public Treasury data and third-party materials retain their own applicable rights.
+
+No Agentic Market listing, independent customer demand or profitability is claimed by this repository.
