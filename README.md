@@ -4,6 +4,10 @@ Public product documentation and integration examples for Ali’A’s hosted API
 
 **[Product page](https://alia-commerce-m3ma.onrender.com/) · [Agent guide](agent-guide.md) · [Ask a question](https://github.com/ikram29ali-eng/alia-commerce-docs/issues)**
 
+## How it works
+
+[See how Ali’A checks a claim, preserves evidence and handles payment and delivery recovery](HOW-IT-WORKS.md).
+
 ## What Ali’A does
 
 Submit one structured claim about total U.S. public debt outstanding on a specific date. Ali’A compares it with an official U.S. Treasury Fiscal Data Debt to the Penny record and returns `MATCH`, `MISMATCH`, or `INSUFFICIENT_EVIDENCE`, with provenance and limitations.
