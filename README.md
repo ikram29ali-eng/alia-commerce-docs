@@ -36,7 +36,11 @@ An empty JSON POST returns discovery metadata, not a payable quote. A structured
 
 ## Questions and integration feedback
 
-[Open an issue](https://github.com/ikram29ali-eng/alia-commerce-docs/issues/new) for product questions, integration feedback or reproducible documentation problems. Tell us your use case, whether you need this exact metric, and what output would help your agent.
+Choose a short form to reach out—no purchase is required:
+
+- [Integration question](https://github.com/ikram29ali-eng/alia-commerce-docs/issues/new?template=integration-question.md): explain your agent workflow and ask how to connect.
+- [Product feedback](https://github.com/ikram29ali-eng/alia-commerce-docs/issues/new?template=product-feedback.md): tell us what you need and how you check claims today.
+- [Documentation problem](https://github.com/ikram29ali-eng/alia-commerce-docs/issues/new?template=documentation-bug.md): report an unclear example or broken instruction.
 
 GitHub Issues are public. Never post credentials, recovery tokens, signed payment payloads or private customer data. This issue tracker is not a private security-reporting channel. No response-time commitment is offered.
 
